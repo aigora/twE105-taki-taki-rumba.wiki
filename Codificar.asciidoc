@@ -17,9 +17,11 @@ Si ya tienes una semilla guardada en tu ordenador, puedes darle a "utilizar semi
 ***
 
 
-->   A continuación, llega la parte de introducir tu mensaje.Tienes las opciones de:  
+->   A continuación, llega la parte de introducir tu mensaje.
+
+Tienes las opciones de:  
                         
-                         * Abrir un archicvo de texto e introducir su contenido .
+                         * Abrir un archivo de texto e introducir su contenido .
                      
                         * Escribir con teclado un mensaje nuevo :
 
@@ -45,7 +47,7 @@ También, los espacios se cambiarán por barras "/".
 
 
 ----
-Advertencia: al final de cada mensaje tienes que darle al tabulador antes de darle a enter o te dará error. 
+Advertencia: al final de cada mensaje tienes que darle al tabulador antes de darle a "enter" o te dará error. 
 (Sin eso nos fallaba el programa y no sabemos aún por qué).
 
 ----
