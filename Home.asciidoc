@@ -4,6 +4,6 @@ Desde aquí te enseñaremos cómo funciona y la manera de usarlo correctamente.
 
 Las dos funciones principales del programa son:
 
-1. https://github.com/aigora/twE105-taki-taki-rumba/wiki/Codificar[Codificar]
-2. Descodificar.
+1. https://github.com/aigora/twE105-taki-taki-rumba/wiki/Codificar[Codificar].
+2. https://github.com/aigora/twE105-taki-taki-rumba/wiki/Descodificar[Descodificar].
 
