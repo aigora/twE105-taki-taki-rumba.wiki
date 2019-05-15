@@ -1,0 +1,9 @@
+*Bienvenido a la wiki del proyecto Enigma.*
+
+Desde aquí te enseñaremos cómo funciona y la manera de usarlo correctamente.
+
+Las dos funciones principales del programa son:
+
+1. Codificar.
+2. Descodificar.
+
