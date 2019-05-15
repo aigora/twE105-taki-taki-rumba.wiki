@@ -1,4 +1,3 @@
-*Codificar*
 
 ***
 La función de codificar se utiliza para cara crear mensajes en clave que después serán descodificados.
