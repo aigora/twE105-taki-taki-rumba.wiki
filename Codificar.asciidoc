@@ -6,7 +6,7 @@ La función de codificar se utiliza para cara crear mensajes en clave que despu�
 ->  Primero, te aparecerán dos opciones: "crear nueva semilla" o "utilizar semilla existente".
 
 Esto se traduce en que el método de codificación es polialfabético, osea que cada letra inicial tiene más de una letra final.
-Cada letra que pongas se convertirá en una letra distinta, pero si a continuación escribes la misma letra, esta no se convertirá en la misma que la anterior. Por cada caracter, las posibilidades de cada letra cambian. Esto se consigue con un generador aleatorio de alfabetos que se guardan como un archivo en tu ordenador y luego se copian dentro del programa. Si es la primera vez que usas este programa en tu sistema necesitas crear este archivo (alfabetos.txt).
+Cada letra que pongas se convertirá en una letra distinta, pero si a continuación escribes la misma letra, esta no se convertirá en la misma que la anterior. Por cada caracter, las posibilidades de cada letra cambian. Esto se consigue con un generador aleatorio de alfabetos que se guardan como un archivo en tu ordenador (alfabetos.txt) y luego se copian dentro del programa. Si es la primera vez que usas este programa en el repositorio hay una versión de este archivo.
 
 Para ello tienes que darle a "crear nueva semilla".
 
